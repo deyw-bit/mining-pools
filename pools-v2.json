@@ -1828,5 +1828,14 @@
     "addresses": [],
     "tags": ["/Noderunners/"],
     "link": "https://pool.noderunners.network"
+  },
+  {
+    "id": 171,
+    "name": "TrustPool",
+    "addresses": [
+      "1PuJjnF476W3zXfVYmJfGnouzFDAXakkL4"
+    ],
+    "tags": ["/trustpool/"],
+    "link": "https://trustpool.ru"
   }
 ]
